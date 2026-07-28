@@ -8,6 +8,17 @@ const student = {
     isRegistered: true,
 };
 //Print name
-console.log("Student Name: " + student.name)
+console.log("Student Name: " + student.name);
 //Print course
-console.log("Course: " + student.course)
+console.log("Course: " + student.course);
+//Print all details
+console.log(student);
+//print passed or fail
+if (student.score >= 50)
+{console.log("Passed")}
+else {console.log("Failed")}
+console.log(student.score)
+console.log("\n---------------------\n");
+
+//part2 ; arrays
+//create an array of five student names
