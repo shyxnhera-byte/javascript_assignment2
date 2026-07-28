@@ -67,3 +67,36 @@ console.log(` Name: ${record.name} , Score: ${record.score} , Result: ${result}`
 
 console.log("\n---------------\n")
 //part 4 ; classes
+class Student {
+    constructor(name, age, course, score){
+        this.name = name;
+        this.age = age;
+        this.course = course;
+        this.score = score;
+    }
+
+
+introduce() {
+    console.log(`Hello ${this.name}!`)
+}
+
+checkResult(){
+    const result = this.score >= 50 ? "Pass" : "Fail"
+    console.log(`${this.name}'s result: ${result} `)
+}
+}
+
+//create student objects
+const student1 = new Student("Ann", 21, "Software Development", 78);
+const student2 = new Student("Kelvin", 19, "Computer Science", 65);
+const student3 = new Student("Reagan", 22, "Data Science", 39);
+
+const allStudents = [student1, student2, student3]
+console.log(allStudents)
+
+//call both methods for each object
+for (const student of allStudents) {
+    student.introduce();
+    student.checkResult()
+    
+}
