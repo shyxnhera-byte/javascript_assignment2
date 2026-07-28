@@ -30,3 +30,6 @@ const studentNames = [
     "Sam "                  
 ]
 console.log(studentNames)
+//Print first and last
+console.log("First: "+studentNames[0]);
+console.log("Last: " + studentNames[4]) //(studentNames[studentNames.length - 1])
