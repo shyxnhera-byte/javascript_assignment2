@@ -10,4 +10,4 @@ const student = {
 //Print name
 console.log("Student Name: " + student.name)
 //Print course
-console.log("Course:")
+console.log("Course: " + student.course)
