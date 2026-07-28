@@ -22,3 +22,11 @@ console.log("\n---------------------\n");
 
 //part2 ; arrays
 //create an array of five student names
+const studentNames = [
+    "Jesse ",
+    "Ann ",
+    "Kelvin ",
+    "Sydney ",
+    "Sam "                  
+]
+console.log(studentNames)
