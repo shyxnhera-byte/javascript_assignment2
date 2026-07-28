@@ -39,3 +39,8 @@ console.log(studentNames)
 //Remove first
 studentNames.shift()
 console.log(studentNames)
+//loop through all names
+studentNames.forEach(name => {
+    console.log(name)
+});
+
