@@ -22,7 +22,7 @@ console.log("\n---------------------\n");
 
 //part2 ; arrays
 //create an array of five student names
-const studentNames = [
+let studentNames = [
     "Jesse ",
     "Ann ",
     "Kelvin ",
@@ -33,3 +33,9 @@ console.log(studentNames)
 //Print first and last
 console.log("First: "+studentNames[0]);
 console.log("Last: " + studentNames[4]) //(studentNames[studentNames.length - 1])
+//Add one student
+studentNames.push("Reagan")
+console.log(studentNames)
+//Remove first
+studentNames.shift()
+console.log(studentNames)
