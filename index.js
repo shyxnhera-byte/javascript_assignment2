@@ -44,3 +44,26 @@ studentNames.forEach(name => {
     console.log(name)
 });
 
+console.log("\n-----------------\n")
+//part3 : arrays of objects
+//create an arrayof student objects with name and score
+const studentRecords = [
+    {name:"Ann" , score:78},
+    {name:"Kelvin" , score:56},
+    {name:"Sydney" , score:65},
+    {name:"Sam" , score:89},
+    {name:"Reagan" , score:39}
+]
+//loop and display name,score, pass/fail
+console.log("Student records; ");
+for (const record of studentRecords) {
+    /*
+    if (record.score >= 50){console.log("Pass")}
+    else {console.log("Fail")}
+    */
+   const result = record.score >= 50 ? "Pass" : "Fail"
+console.log(` Name: ${record.name} , Score: ${record.score} , Result: ${result}`)
+}
+
+console.log("\n---------------\n")
+//part 4 ; classes
